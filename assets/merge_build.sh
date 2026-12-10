@@ -7,7 +7,7 @@ DOWNLOAD_DIR="."
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
 KEY_DIR="${SCRIPT_DIR}/key/"
 GAME_SERVER=$1
-APK_URL=$2
+APK_URL="https://github.com/chenmaki02-prog/AL-Build/releases/download/v9.8.3/blhx_9.8.3_202611161705_20261126_043553_abcf8.apk"
 BUILD_TYPE="APK"
 
 # 路径变量 — 由 SET_BUILD_PATHS 统一赋值
